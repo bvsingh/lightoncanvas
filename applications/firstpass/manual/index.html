@@ -45,7 +45,15 @@
             <h2>Objective</h2>
             <p>Downloading thousands of photographs from multiple memory cards can be a considerable challenge, particularly as each card must be downloaded individually, even when using several card readers. Furthermore, the initial editing process — rating, deleting, and detailed viewing — demands substantial time and effort. This software is specifically designed to assist photographers in reducing this workload by significantly expediting both the downloading process and the first pass edit, all within a single application.</p>
             <p>This version of FirstPass has been re-imagined using SwiftUI and Swift.</p>
-            <p class="loc-manual-note"><strong>Requirements:</strong> <em>The current release is version 1.8.1, available on the Mac App Store and requiring macOS 14.6 or later.</em></p>
+            <p class="loc-manual-note"><strong>Requirements:</strong> <em>The current release is version 2.0, available on the Mac App Store and requiring macOS 14.6 or later.</em></p>
+            <h2>New in 2.0</h2>
+            <p class="loc-app-announcement">New: FirstPass 2.0 is here — free to download with a 30-day free trial, and included at no cost for everyone who bought FirstPass 1.</p>
+            <ul class="loc-manual-list">
+              <li><p class="m-0"><strong>Free to try.</strong> FirstPass is free to download. Browsing, viewing and exporting are always free, and every other feature can be tried free for 30 days. After that, buy FirstPass 2 once or subscribe yearly or monthly. See Licence, below.</p></li>
+              <li><p class="m-0"><strong>Included for FirstPass 1 owners.</strong> If you bought FirstPass 1, FirstPass 2 and every 2.x update are yours at no cost.</p></li>
+              <li><p class="m-0"><strong>Videos and sidecars from the card.</strong> Fast mode now copies every file in the card’s DCIM folder, not just the photographs, as Automatic mode does. A sidecar (XMP, WAV or XML) is named after the photograph it travels with, so it keeps its partner’s name and sequence number.</p></li>
+              <li><p class="m-0"><strong>Folders open faster</strong> — in about a fifth of the time.</p></li>
+            </ul>
             <p><strong>Version 1.8.1</strong> makes Keep Zoom Between Images hold true 100% on Sony RAW files, fills the window sharply with Sony RAW files at Fit, and opens RAW photographs from most cameras at full size faster. Double-clicking a photograph zooms straight away, with a small spinner while the full image is prepared.</p>
             <h2>New in 1.8</h2>
             <ul class="loc-manual-list">
@@ -241,7 +249,7 @@
               <li><p class="m-0">When it finishes, a summary offers Show in Finder.</p></li>
             </ul>
             <h3>Settings</h3>
-            <p>Settings are organised into four tabs — General, Download, Verification and Colors. It is worth configuring Download and Verification before your first import, because they decide where your files land and how thoroughly each copy is checked.</p>
+            <p>Settings are organised into five tabs — General, Download, Verification, Colors and Licence. It is worth configuring Download and Verification before your first import, because they decide where your files land and how thoroughly each copy is checked.</p>
             <p class="loc-manual-tab-heading" style="font-weight: 700">General</p>
             <img src="../../../images/manual/SettingsGeneral.png" alt="The General settings tab, upper half" class="loc-manual-img" />
             <img src="../../../images/manual/SettingsGeneralMore.png" alt="The General settings tab, lower half" class="loc-manual-img" />
@@ -303,6 +311,21 @@
               <li><p class="m-0"><strong>Flag Colors</strong> — the nine colour flags assigned with ⌘1–⌘9 and removed with ⌘0. Click a swatch to change it. A flag is stored as a number alongside the star rating, so recolouring the palette re-colours every image already flagged with that slot.</p></li>
               <li><p class="m-0"><strong>Reset to Defaults</strong> — restores the shipped palette.</p></li>
             </ul>
+            <p class="loc-manual-tab-heading" style="font-weight: 700">Licence</p>
+            <img src="../../../images/manual/Purchase-2.0.png" alt="The FirstPass 2 purchase window: start the 30-day free trial, buy FirstPass 2 once, or subscribe yearly or monthly, with Restore Purchases, I already own FirstPass and Manage Subscriptions" class="loc-manual-img" />
+            <p class="loc-manual-note"><em>The same options appear in their own window whenever you choose a locked feature, and under FirstPass ▸ Settings ▸ Licence.</em></p>
+            <p>What this Mac is licensed for, and the ways to change it. It shows your current licence — the free trial and the days left, FirstPass 2, or a subscription and its next renewal — and offers:</p>
+            <ul class="loc-manual-list">
+              <li><p class="m-0"><strong>Start 30-day free trial</strong> — every feature for 30 days. Nothing is charged and nothing renews, and it can be used once per Apple Account.</p></li>
+              <li><p class="m-0"><strong>FirstPass 2</strong> — $59.99 once (launch price; $69.99 from 1 February 2027), with every 2.x update included.</p></li>
+              <li><p class="m-0"><strong>FirstPass yearly</strong> — $24.99 a year, every feature including future major versions, with the first month free for new subscribers.</p></li>
+              <li><p class="m-0"><strong>FirstPass monthly</strong> — $7.99 a month, every feature including future major versions.</p></li>
+              <li><p class="m-0"><strong>I already own FirstPass</strong> — asks the App Store again, for a FirstPass 1 owner who is being offered the trial.</p></li>
+              <li><p class="m-0"><strong>Restore Purchases</strong> — for a purchase or subscription made on another Mac with the same Apple Account.</p></li>
+              <li><p class="m-0"><strong>Manage Subscriptions</strong> — opens your Apple Account to change or cancel a subscription. FirstPass cannot cancel one for you.</p></li>
+            </ul>
+            <p class="loc-manual-note"><em>US pricing; Apple sets the price in other regions. Subscriptions renew automatically until cancelled.</em></p>
+            <p class="loc-manual-note"><strong>Note:</strong> <em>Without a licence, browsing, viewing and exporting still work. Downloading from cards and cameras, rating, flagging and picks, Compare, closing stacks, ranking bursts and renaming show a lock, and choosing one opens these options. The trial and purchases are checked with the App Store; if it can’t be reached, a licence already confirmed keeps working for a few days.</em></p>
             <h3>File Renaming</h3>
             <p>Along with renaming files while they are being downloaded from a camera or a card, photographs can be renamed in place in the gallery: select them and choose Edit ▸ Rename…, or Rename in the context menu. This does not move the files to a different folder. The same tokens are available as for downloads.</p>
             <p>In the rename window, build the name from tokens, choose whether date tokens use each photograph’s EXIF date, and set the number the sequence starts at. The preview shows every new name before anything changes; a name that is already taken is stepped aside rather than skipped, and any photograph that could not be renamed is named afterwards.</p>
@@ -340,6 +363,7 @@
             <ul class="loc-manual-list">
               <li><p class="m-0">Automatic — drives the camera over PTP. Works with any camera, whether connected directly or through a card reader, and never asks for permission. Slower on a large card.</p></li>
               <li><p class="m-0">Fast — copies straight off a mounted card’s filesystem, which is far quicker. The first time you insert each card, macOS asks you to grant access to it once; after that the card is remembered.</p></li>
+              <li><p class="m-0">Both modes copy every file in the card’s DCIM folder — photographs, videos and sidecars. A sidecar is named after the photograph it belongs to.</p></li>
             </ul>
             <p class="loc-manual-note"><strong>Note:</strong> <em>Because a card’s one-time access grant cannot be given while nobody is watching, Fast mode and “start downloading automatically” cannot both be on. Your automatic-start preference is remembered and applies again in Automatic mode.</em></p>
             <p class="loc-manual-note"><strong>Note:</strong> <em>Cards and cameras are browsed read-only: FirstPass never writes ratings or any other file back to a card, so nothing on the card is modified before it is copied.</em></p>

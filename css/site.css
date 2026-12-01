@@ -858,3 +858,19 @@ hr {
     .loc-shortcut-row { flex-direction: column; gap: 2px; }
     .loc-shortcut-key { flex: none; }
 }
+
+/* A release announcement at the top of an app card or product page. */
+.loc-app-announcement {
+    font-size: 15px;
+    color: var(--color-text-strong);
+    border-left: 3px solid var(--color-accent);
+    padding: 6px 0 6px 12px;
+    margin: 6px 0 12px;
+    clear: left;
+}
+.loc-app-pricing-heading {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--color-text-strong);
+    margin: 14px 0 4px;
+}
