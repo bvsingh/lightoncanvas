@@ -48,6 +48,7 @@
             <p class="loc-manual-note"><strong>Requirements:</strong> <em>The current release is version 2.0, available on the Mac App Store and requiring macOS 14.6 or later.</em></p>
             <h2>New in 2.0</h2>
             <p class="loc-app-announcement">New: FirstPass 2.0 is here — free to download with a 30-day free trial, and included at no cost for everyone who bought FirstPass 1.</p>
+            <p><strong>Version 2.0.1</strong> adds two keys to focus mode: ⌫ moves the photograph to the Trash and shows the next one, and ⌘I opens a floating info panel. Renaming a folder in FirstPass keeps the ratings and colour flags of the photographs inside it, a renamed pinned folder stays pinned, the sidebar lists folders and drives in the Finder’s order, and bursts are grouped within 0.3 seconds by default.</p>
             <ul class="loc-manual-list">
               <li><p class="m-0"><strong>Free to try.</strong> FirstPass is free to download. Browsing, viewing and exporting are always free, and every other feature can be tried free for 30 days. After that, buy FirstPass 2 once or subscribe yearly or monthly. See Licence, below.</p></li>
               <li><p class="m-0"><strong>Included for FirstPass 1 owners.</strong> If you bought FirstPass 1, FirstPass 2 and every 2.x update are yours at no cost.</p></li>
@@ -109,7 +110,7 @@
             <p><strong>Managing folders.</strong> Right-click a folder in the tree, in Pinned or on an external disk for:</p>
             <ul class="loc-manual-list">
               <li><p class="m-0"><strong>New Folder…</strong> — creates a folder inside it. The browse root’s section title offers the same, at the top of the tree.</p></li>
-              <li><p class="m-0"><strong>Rename Folder…</strong></p></li>
+              <li><p class="m-0"><strong>Rename Folder…</strong> — the photographs inside keep their ratings and colour flags. A large folder shows its progress; if FirstPass is interrupted, it offers to finish the next time it opens.</p></li>
               <li><p class="m-0"><strong>Pin Folder</strong> or <strong>Unpin Folder</strong></p></li>
               <li><p class="m-0"><strong>Delete Folder…</strong> — moves the folder and everything inside it to the Trash, after asking.</p></li>
               <li><p class="m-0"><strong>Grant Access…</strong> — shown on a folder FirstPass is not yet allowed to read.</p></li>
@@ -223,6 +224,8 @@
             <h3>Focus Mode</h3>
             <p class="loc-manual-note"><em>New in version 1.8.</em></p>
             <p>Press ⌘L (View ▸ Enter Focus Mode), or Space on a photograph, and the sidebar, toolbar, browser and title bar all fall away, leaving the picture. ← and → move through the folder, 0–5 rate and ⌘1–⌘9 flag, and a badge on the image confirms each one. Press ⌘L or Escape to come back.</p>
+            <p class="loc-manual-note"><em>⌫ and the info panel are new in version 2.0.1.</em></p>
+            <p>⌫ moves the photograph on screen to the Trash and shows the one that takes its place; deleting the last photograph in the folder leaves focus mode. ⌘I opens a floating panel over the picture with the photograph’s name, rating and colour flag, its histogram and the Info table, and it follows you from photograph to photograph. Drag it by its title strip and it comes back where you left it. Escape closes the panel first, then focus mode.</p>
             <h3>Browsing Sub-folders</h3>
             <p>Browser ▸ Include Sub-folders shows a folder together with all of the images inside its sub-folders in a single gallery. It is on by default; turn it off to see only the images a folder directly contains.</p>
             <h3>Slideshow</h3>
@@ -259,7 +262,7 @@
               <li><p class="m-0"><strong>Compact image browser</strong> — hides filenames and rating stars and tightens the spacing so images use more of the window.</p></li>
               <li><p class="m-0"><strong>Show all images in landscape</strong> — available while compact mode is on. Rotates portrait photos so every cell in the grid has the same orientation and the rows pack tightly.</p></li>
               <li><p class="m-0"><strong>Always Decode RAW</strong> — decodes RAW files fully in the background so the viewer shows a sharper image instead of the camera’s quick embedded preview. Double-clicking an image always decodes it. Uses more CPU and memory.</p></li>
-              <li><p class="m-0"><strong>Group bursts</strong> — folds frames shot close together into stacks. Off by default. Under it: <strong>Group frames within</strong> (1 second by default), <strong>Smallest burst</strong> (2 frames), <strong>Show at most</strong> (12 frames when a stack is open), and <strong>Rank the frames in each burst</strong> (on).</p></li>
+              <li><p class="m-0"><strong>Group bursts</strong> — folds frames shot close together into stacks. Off by default. Under it: <strong>Group frames within</strong> (0.3 seconds by default), <strong>Smallest burst</strong> (2 frames), <strong>Show at most</strong> (12 frames when a stack is open), and <strong>Rank the frames in each burst</strong> (on).</p></li>
               <li><p class="m-0"><strong>Ask before moving or deleting</strong> — the number of photographs above which FirstPass asks first, 10 by default. One number covers both: moving takes originals out of where they were, and deleting sends them to the Trash. <strong>0 asks every time</strong>, and Cancel is the default answer. Copying is never interrupted, because nothing is removed.</p></li>
               <li><p class="m-0"><strong>Slideshow → Transition</strong> — None, Crossfade or Slide between images.</p></li>
               <li><p class="m-0"><strong>Slideshow → Time on each slide</strong> — how long each image is shown while the slideshow plays, from 0.5 to 60 seconds.</p></li>
@@ -554,7 +557,19 @@
                 <p class="loc-shortcut-action">Flag</p>
               </div>
               <div class="loc-shortcut-row">
-                <p class="loc-shortcut-key">Esc or ⌘L</p>
+                <p class="loc-shortcut-key">⌫</p>
+                <p class="loc-shortcut-action">Move the photograph to the Trash</p>
+              </div>
+              <div class="loc-shortcut-row">
+                <p class="loc-shortcut-key">⌘I</p>
+                <p class="loc-shortcut-action">Show or hide the info panel</p>
+              </div>
+              <div class="loc-shortcut-row">
+                <p class="loc-shortcut-key">Esc</p>
+                <p class="loc-shortcut-action">Close the info panel, or leave focus mode</p>
+              </div>
+              <div class="loc-shortcut-row">
+                <p class="loc-shortcut-key">⌘L</p>
                 <p class="loc-shortcut-action">Leave focus mode</p>
               </div>
             </div>
